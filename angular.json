@@ -2,7 +2,8 @@
   "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
   "version": 1,
   "cli": {
-    "packageManager": "npm"
+    "packageManager": "npm",
+    "analytics": "c6787fdc-a274-4e96-a85a-2530f8af11b4"
   },
   "newProjectRoot": "projects",
   "projects": {
@@ -22,11 +23,25 @@
               {
                 "glob": "**/*",
                 "input": "public"
+              },
+              {
+                "glob": "**/*",
+                "input": "src/assets",
+                "output": "assets"
               }
             ],
             "styles": [
-              "src/styles.css"
-            ]
+                "node_modules/@syncfusion/ej2-base/styles/material.css",
+                "node_modules/@syncfusion/ej2-buttons/styles/material.css",
+                "node_modules/@syncfusion/ej2-calendars/styles/material.css",
+                "node_modules/@syncfusion/ej2-dropdowns/styles/material.css",
+                "node_modules/@syncfusion/ej2-inputs/styles/material.css",
+                "node_modules/@syncfusion/ej2-navigations/styles/material.css",
+                "node_modules/@syncfusion/ej2-popups/styles/material.css",
+                "node_modules/@syncfusion/ej2-schedule/styles/material.css",
+                "src/styles.css"
+]
+
           },
           "configurations": {
             "production": {
